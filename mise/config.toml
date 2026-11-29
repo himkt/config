@@ -97,7 +97,7 @@ NSGlobalDomain = { ApplePressAndHoldEnabled = false, "com.apple.keyboard.fnState
 "aqua:neovim/neovim" = "v0.12.6"
 "aqua:ogulcancelik/herdr" = "v0.9.5"
 "aqua:openai/codex" = "v0.171.0"
-"aqua:pnpm/pnpm" = "12.22.0"
+"aqua:pnpm/pnpm" = "12.23.0"
 "aqua:suzuki-shunsuke/pinact" = "v5.0.2"
 "aqua:tmux/tmux-builds" = "v3.8"
 "vfox:jdx/vfox-gcloud" = "591.0.0"
