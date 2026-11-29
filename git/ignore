@@ -1,5 +1,4 @@
 # editor
-.vim
 .vscode
 
 # ruby
@@ -11,17 +10,9 @@
 *.egg-info
 .mypy_cache
 
-# jetbrains
-.idea
-
 # mise
 .mise
 
 .DS_Store
 
-.apple-silicon-platform
-
 **/.claude
-**/CLAUDE.md
-
-**/.claude/settings.local.json
