@@ -88,7 +88,6 @@ NSGlobalDomain = { ApplePressAndHoldEnabled = false, "com.apple.keyboard.fnState
 "aqua:earendil-works/pi" = "v1.8.0"
 "aqua:git-lfs/git-lfs" = "v3.8.1"
 "aqua:hashicorp/terraform" = "v1.17.3"
-"aqua:jdx/jactionlint" = "v2.7.1"
 "aqua:jqlang/jq" = "1.8.2"
 "aqua:junegunn/fzf" = "v0.75.0"
 "aqua:Kitware/CMake" = "v4.5.1"
@@ -106,6 +105,7 @@ NSGlobalDomain = { ApplePressAndHoldEnabled = false, "com.apple.keyboard.fnState
 "core:node" = "26.15.0"
 "core:rust" = "1.100.1"
 "core:zig" = "v0.15.2"
+"github:jdx/arbitre" = "v3.0.0"
 
 [settings]
 all_compile = false
