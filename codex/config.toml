@@ -1,6 +1,6 @@
-model_reasoning_effort = "medium"
+model_reasoning_effort = "high"
 personality = "pragmatic"
-model = "gpt-6.2-sol"
+model = "gpt-6.3-astra"
 approvals_reviewer = "auto_review"
 
 [features]
