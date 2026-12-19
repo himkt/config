@@ -82,7 +82,6 @@ NSGlobalDomain = { ApplePressAndHoldEnabled = false, "com.apple.keyboard.fnState
 "aqua:BurntSushi/ripgrep" = "16.0.0"
 "aqua:cli/cli" = "v2.106.1"
 "aqua:derailed/k9s" = "v0.60.0"
-"aqua:earendil-works/pi" = "v1.8.0"
 "aqua:git-lfs/git-lfs" = "v3.8.1"
 "aqua:hashicorp/terraform" = "v1.17.3"
 "aqua:jqlang/jq" = "1.8.2"
