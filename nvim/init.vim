@@ -12,8 +12,7 @@
 "" disable mouse
 set mouse=
 
-"" use python3 installed globally
-let g:python3_host_prog=$PYTHONSYSTEMPATH
+let g:loaded_python3_provider = 0
 
 "" load basic vim configuration
 source $HOME/.config/nvim/vimrc
