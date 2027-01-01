@@ -76,7 +76,7 @@ NSGlobalDomain = { ApplePressAndHoldEnabled = false, "com.apple.keyboard.fnState
 [tools]
 "aqua:anomalyco/opencode" = "v2.6.7"
 "aqua:ajeetdsouza/zoxide" = "v0.11.0"
-"aqua:anthropics/claude-code" = "v2.1.357"
+"aqua:anthropics/claude-code" = "v2.1.358"
 "aqua:astral-sh/uv" = "0.14.0"
 "aqua:aws/aws-cli" = "2.44.8"
 "aqua:BurntSushi/ripgrep" = "16.0.0"
@@ -100,7 +100,7 @@ NSGlobalDomain = { ApplePressAndHoldEnabled = false, "com.apple.keyboard.fnState
 "cargo:sheldon" = { version = "0.8.6", features = ["vendored-openssl"] }
 "core:java" = "26.0.1"
 "core:node" = "26.15.1"
-"core:rust" = "1.100.1"
+"core:rust" = "1.101.0"
 "core:zig" = "0.17.1"
 "github:jdx/arbitre" = "v3.1.0"
 
