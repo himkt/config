@@ -206,6 +206,12 @@ if [ -f "$HOME/.cargo/env" ]; then
   . "$HOME/.cargo/env"
 fi
 
+if command -v cafleet > /dev/null; then
+  alias claude='cafleet launch -- claude'
+  alias codex='cafleet launch -- codex'
+  alias opencode='cafleet launch -- opencode'
+fi
+
 for source in $(find $HIMKT_DOTFILES_PRIVATE_CONFIG_DIR -name "*.post.zsh")
 do
   source $source
